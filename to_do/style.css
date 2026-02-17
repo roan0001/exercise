@@ -1,0 +1,51 @@
+body {
+  background: #9678af;
+
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/***SKRIVE TASK FELT***/
+
+#todo_txt {
+  background: #ffffff;
+  padding: 25px;
+  width: 550px;
+  border-radius: 10px;
+}
+
+.submit_btn {
+  background: #ffffff;
+  padding: 20px;
+  width: 200px;
+  border-radius: 10px;
+  font-size: large;
+}
+
+/*** BOX OM TASK FELT ***/
+h2 {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-left: 5px;
+  justify-content: center;
+}
+.todo-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #edeef0;
+  border-radius: 30px;
+  padding-left: 20px;
+  margin-bottom: 25px;
+}
+.todo-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 15px 0;
+  font-size: 20px;
+}
