@@ -1,0 +1,38 @@
+[
+  {
+    "fullname": "Mandu the amazing cat",
+    "desc": "amazing",
+    "type": "cat",
+    "age": 10
+  },
+  {
+    "fullname": "Mia the black cat",
+    "desc": "black",
+    "type": "cat",
+    "age": 10
+  },
+  {
+    "fullname": "Leeloo the growing dog",
+    "desc": "growing",
+    "type": "dog",
+    "age": 3
+  },
+  {
+    "fullname": "Toothless the trained dragon",
+    "desc": "trianed",
+    "type": "dragon",
+    "age": 14
+  },
+  {
+    "fullname": "ScoobyDoo the wondering dog",
+    "desc": "wondering",
+    "type": "dog",
+    "age": 58
+  },
+  {
+    "fullname": "Horsey the horsing horse",
+    "desc": "horsing",
+    "type": "horse",
+    "age": 10
+  }
+]

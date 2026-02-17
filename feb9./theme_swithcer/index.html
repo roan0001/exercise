@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        [data-theme="hawaii"] {
+            --header-bg-col: red;
+            --font-color: purple;
+            --main-bg-col: yellow;
+            --footer-bg-col: limegreen;
+        }
+
+        [data-theme="dark"] {
+            --header-bg-col: black;
+            --font-color: white;
+            --main-bg-col: grey;
+            --footer-bg-col: skyblue;
+        }
+
+        header {
+            background-color: var(--header-bg-col);
+            color: var(--font-color);
+        }
+
+        main {
+            background-color: var(--main-bg-col);
+        }
+
+        footer {
+            background-color: var(--footer-bg-col);
+        }
+    </style>
+</head>
+
+<body data-theme="data-theme">
+    <header>
+        <h1>Theme switcher</h1>
+    </header>
+
+    <main>
+
+        <button type="button" onclick="setHawaiiTheme();">Hawaii</button>
+        <button type="button" onclick="setDarkTheme();">Dark</button>
+        <h2>Here is the main</h2>
+    </main>
+    <footer>
+        <h2>Here is the footer</h2>
+    </footer>
+    <script src="js.js"></script>
+</body>
+
+</html>
